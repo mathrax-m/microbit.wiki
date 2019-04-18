@@ -1,5 +1,3 @@
-# micro:bit
-
 ## Chapter01 : micro:bitとは？
 
 #### 01-1. micro:bitとは？
